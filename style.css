@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap");
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  background: #ffc8dd;
+  /* border-radius: 1.5em;
+   box-shadow: 0 8px 24px 0 rgba(95, 37, 45, 0.20), 
+              0 2px 8px 0 rgba(95, 37, 45, 0.10);  */
+  border-radius: 30px;
+  border-bottom: 10px solid #d5a5a5;
+  border-right: 10px solid #d5a5a5;
+  width: 95vw;
+  max-width: 370px;
+  min-width: 220px;
+  padding: 1.4em 1em 2.2em 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1em;
+}
+
+#newPass {
+  width: 100%;
+  min-height: 2.6em;
+  max-height: 4.1em;
+  font-size: clamp(1.05em, 4vw, 1.3em);
+  overflow-x: auto;
+  word-break: break-all;
+  background: #d5a5a5;
+  border-radius: 0.8em;
+  text-align: center;
+  margin-bottom: 0.8em;
+}
+
+#copyBtn {
+  font-size: 1.3em;
+  margin-left: 0.4em;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.SecondDiv {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+#range {
+  flex-grow: 1;
+  accent-color: #d5a5a5;
+}
+
+#rangeVal {
+  min-width: 2em;
+  display: inline-block;
+  text-align: center;
+}
+
+.thirdDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7em;
+}
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+input[type="checkbox"] {
+  width: 1.1em;
+  height: 1.1em;
+  cursor: pointer;
+}
+
+label {
+  font-size: 1em;
+  user-select: none;
+}
+
+#genPass {
+  width: 100%;
+  padding: 0.7em;
+  margin-top: 1em;
+  background: #d5a5a5;
+  border: none;
+  border-radius: 0.8em;
+  font-size: 1.07em;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+#genPass:hover {
+  background: #eeafaf;
+  transform: scale(1.04);
+}
+
+@media (max-width: 600px) {
+  .main {
+    max-width: 99vw;
+    min-width: 90vw;
+    padding: 0.7em 0.2em 1.4em 0.2em;
+    border-radius: 1.1em;
+  }
+  #newPass {
+    font-size: clamp(1em, 4.5vw, 1.09em);
+    min-height: 2em;
+    max-height: 2.5em;
+  }
+  #genPass {
+    font-size: 1em;
+    padding: 0.4em;
+  }
+}
+
+@media (max-width: 400px) {
+  .main {
+    max-width: 99vw;
+    min-width: unset;
+    padding: 0.2em;
+    border-radius: 0.7em;
+  }
+  #newPass {
+    font-size: 1em;
+    min-height: 1.6em;
+    max-height: 1.9em;
+  }
+  .thirdDiv label {
+    font-size: 0.96em;
+  }
+  #genPass {
+    padding: 0.2em;
+    font-size: 0.97em;
+  }
+}
